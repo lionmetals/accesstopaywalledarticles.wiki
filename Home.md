@@ -1,4 +1,4 @@
-<h1>Task: How to get access to articles behind paywalls faster</h1>
+<h1>Task: How to get access to paywalled articles faster</h1>
 
 <h2>Overview</h2>
 I've detailed how I would accomplish this task below. The list is ranked by time and resource efficiency. This is not meant to be an exhaustive list, but a look into my thought process as I will most likely revise this process with further knowledge and experience.
